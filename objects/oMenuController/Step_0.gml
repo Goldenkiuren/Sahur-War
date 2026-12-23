@@ -31,3 +31,12 @@ for (var i = 0; i < num_rooms; i++) {
         }
     }
 }
+
+// The language option: switch between English and Portuguese
+if (my >= language_y && my < language_y + menu_item_height && abs(mx - menu_x) < 200) {
+	selected_option = num_rooms;
+	if (mouse_check_button_pressed(mb_left)) {
+		global.language = 1 - global.language;
+		SaveSettings();
+	}
+}

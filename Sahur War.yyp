@@ -197,6 +197,7 @@
     {"id":{"name":"scEnemy","path":"scripts/scEnemy/scEnemy.yy",},},
     {"id":{"name":"scPlayer","path":"scripts/scPlayer/scPlayer.yy",},},
     {"id":{"name":"scRooms","path":"scripts/scRooms/scRooms.yy",},},
+    {"id":{"name":"scSettings","path":"scripts/scSettings/scSettings.yy",},},
     {"id":{"name":"scStopTransformSound","path":"scripts/scStopTransformSound/scStopTransformSound.yy",},},
     {"id":{"name":"mGame","path":"sounds/mGame/mGame.yy",},},
     {"id":{"name":"sfxAssassino","path":"sounds/sfxAssassino/sfxAssassino.yy",},},

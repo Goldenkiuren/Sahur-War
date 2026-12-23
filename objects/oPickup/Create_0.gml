@@ -18,6 +18,8 @@ for (var i = 0; i < array_length(ground_list); i++) {
     
     // Test position without committing to it yet
     if (!place_meeting(test_x, test_y, oSpawner)
+    && !place_meeting(test_x, test_y, oSpawnerGround)
+    && !place_meeting(test_x, test_y, oSpawnerFloating)
     && !instance_place(test_x, test_y, object_index)
     && !instance_place(test_x, test_y, oPlayer)) {
         
