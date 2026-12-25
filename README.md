@@ -5,7 +5,7 @@
 [![Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0078D6)](#getting-started)
 
 **Sahur War is a 2D arena platformer starring forty characters from the "Italian brainrot"
-meme.** Skeletons, bats and ghouls pour out of portals while you hunt for gems. Every gem is a
+meme.** Skeletons, bats and reapers pour out of portals while you hunt for gems. Every gem is a
 point and turns you into a different random character with its own attack, from Tung Tung Tung
 Sahur's bat to Bombardiro Crocodilo's bombs. Touch an enemy or fall in the lava and the run is
 over. The game is in English, and the menu switches it to Portuguese.
@@ -38,7 +38,7 @@ English and Portuguese.
 | Gem | A point. Touch it to change into a random different character, and a new gem appears somewhere else. |
 | Skeleton | Walks along the platforms and turns around at walls. |
 | Bat | Flies around the map, bouncing off walls. A stunned bat drops to the ground until the stun wears off, and a frozen one stays there. |
-| Ghoul | A bigger, slower skeleton. |
+| Reaper | A bigger, slower skeleton. |
 | Portal | Where enemies come from: green portals send any kind, red ones only walkers, blue ones only bats. They start at one enemy every 4 seconds and speed up to one a second. |
 | Lava | Kills you. It also kills enemies that fall in, but each of those comes back *enraged*: red and twice as fast. |
 
@@ -78,7 +78,7 @@ handles walking, jumping and gravity with the functions in [scPlayer](scripts/sc
 Each child adds its own cooldown and calls its attack from [scAttack](scripts/scAttack/scAttack.gml),
 and each attack is an object of its own that moves, collides and cleans up after itself.
 Enemies work the same way: `oEnemy` holds the status effects (stun, freeze, poison, charm,
-dance, slow), and the skeleton, bat and ghoul each fill in their own movement.
+dance, slow), and the skeleton, bat and reaper each fill in their own movement.
 
 Changing character means creating the new character where the old one stood, copying its
 facing and pushing it out of any wall it lands in, then destroying the old one. This happens in
