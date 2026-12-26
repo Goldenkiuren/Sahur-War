@@ -1,5 +1,7 @@
 # Sahur War
 
+*[Leia em português](README.pt-BR.md)*
+
 [![GML](https://img.shields.io/badge/language-GML-71B417)](scripts/scAttack/scAttack.gml)
 [![GameMaker](https://img.shields.io/badge/engine-GameMaker-000000?logo=gamemaker&logoColor=white)](https://gamemaker.io/)
 [![Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0078D6)](#getting-started)
